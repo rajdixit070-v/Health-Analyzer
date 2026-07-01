@@ -1,0 +1,5 @@
+streamlit
+vadersentiment
+textblob
+pandas
+plotly
